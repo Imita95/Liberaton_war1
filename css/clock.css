@@ -1,0 +1,72 @@
+/* Live Clock Styles */
+.live-watch {
+  position: fixed;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--primary-green), var(--accent-red));
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px 12px 0 0;
+  padding: 0.5rem 1.5rem;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  z-index: 9999;
+  text-align: center;
+  min-width: 280px;
+  max-width: 90vw;
+  font-family: 'Playfair Display', serif;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  height: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.live-watch .live-clock {
+  font-size: 1.4rem;
+  line-height: 1.2;
+}
+
+.live-watch .live-date {
+  font-size: 0.8rem;
+}
+
+.live-clock {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.live-date {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.live-date-bn {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .live-watch {
+    top: 10px;
+    padding: 0.8rem 1.5rem;
+    min-width: 280px;
+  }
+  
+  .live-clock {
+    font-size: 1.5rem;
+  }
+}
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(253, 185, 19, 0.5); }
+  50% { box-shadow: 0 0 30px rgba(253, 185, 19, 0.8); }
+}
+
+.live-watch {
+  animation: glow 3s ease-in-out infinite;
+}
